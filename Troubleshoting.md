@@ -10,7 +10,8 @@ Thanks to [file structure](https://github.com/Skidamek/AutoModpack/wiki/File-Str
 Just [add the required mod](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation) to the modpack, re-generate it and start the game again. (It should update modpack and boot properly)
 
 ## My Mods Have Gone
-That's probably because modpack you're using contains the same mod (with the same mod ID)
+That's probably because modpack you're using contains the same mod (mod with the same mod ID, not necessarily exactly the same)
+
 Behavior of duplicated files from default mods folder and automodpack modpack mods folder should work like this:
 - It moves what it can move.
 - If the mod is a duplicate of what modpack contains then it removes it from default mods folder

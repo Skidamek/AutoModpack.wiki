@@ -13,8 +13,8 @@ Just [add the required mod](https://github.com/Skidamek/AutoModpack/wiki/Modpack
 That's probably because modpack you're using contains the same mod (mod with the same mod ID, not necessarily exactly the same)
 
 Behavior of duplicated files from default mods folder and automodpack modpack mods folder should work like this:
-- It moves what it can move.
-- If the mod is a duplicate of what modpack contains then it removes it from default mods folder
+- Basically it moves what it can move.
+- If the mod is a duplicate of what modpack contains then it removes it from default mods folder.
 - If you have mods which are also a duplicates of what modpack contains but other non modpack mods require them to work, they should stay.
 
 If it causes you to crash game (which it shouldn't) please report.

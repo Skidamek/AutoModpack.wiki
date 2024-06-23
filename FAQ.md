@@ -4,7 +4,7 @@ Yes, you can add any mod you want to use alongside downloaded modpack by just pl
 ### How can I delete files from modpack?
 Delete file from server, or exclude it from sync, read about `syncFiles` in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
 
-### Can I force remove/disable non modpack files/mods from player use?
+### Can I remove/disable non modpack files/mods from player use?
 Not yet, it may come in the future.
 
 ### Do I have to open any port on my router?

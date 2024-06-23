@@ -1,5 +1,5 @@
 ## My Modpack Crashes
-There could occur situation that mods in your modpack require some dependency that modpack doesn't provide.
+There can happen situation that mods in your modpack require some dependency that modpack doesn't provide.
 
 Client crashed, AutoModpack doesn't have any way to fix it right?
 

@@ -5,7 +5,7 @@ Client crashed, AutoModpack doesn't have any way to fix it right?
 
 Well, in fact... It does!
 
-Thanks to [file structure](https://github.com/Skidamek/AutoModpack/wiki/File-Structure-&-Logic#client) you **can** fix this incompatibility error without manually moving any files on client side! Just drop the required mod to the [modpack](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation), re-generate modpack and on client side just start the game again.
+Thanks to [file structure](https://github.com/Skidamek/AutoModpack/wiki/File-Structure-&-Logic#client) you **can** fix this incompatibility error without manually moving any files on client side! Just drop the required mod to the [modpack](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation), re-generate server modpack and just start the game again.
 
 ## My Mods Have Gone
 That's probably because modpack you're using contains the same mod (with the same mod ID)

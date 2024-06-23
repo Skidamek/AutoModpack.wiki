@@ -1,0 +1,15 @@
+All of the AutoModpack files are kept inside `~/automodpack/` folder.
+
+### Server
+Modpack is generated from files inside `~/automodpack/host-modpack/main/` which translates to `~/.minecraft/` (root minecraft instance) folder on client.
+
+Modpack generation means creation of `~/automodpack/host-modpack/modpack-content.json` which contains every file of modapck.
+
+### Client
+All of downloaded modpacks are kept inside `~/automodpack/modpacks/`.
+
+All of the selected modpack files are copied to `~/.minecraft/` besides **mods**.
+
+Mods are not copied for a reason, it gives AutoModpack full control of what and when load into the loader.
+
+Thanks to that modpack can be seamlessly updated before loading the mods then load latest from modpack and boot into the game, otherwise it would require restart.

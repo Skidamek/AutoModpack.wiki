@@ -19,3 +19,6 @@ Clients always try to sync to the server's version of AutoModpack which is alway
 
 ### Why is the host modpack path so long?
 There are plans to implement ability of adding more than just one, `main` modpack.
+
+### Does this mod updates other mods?
+No, it's out of scope for of this project. This mod only synchronizes server modpack to the clients.

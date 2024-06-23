@@ -1,3 +1,6 @@
+### Can I use non modpack mods on client?
+Yes, you can add any mod you want to use alongside downloaded modpack by just placing the mod into the default mods folder.
+
 ### Do I have to open any port on my router?
 No, you don't need to. By default AutoModpack injects into minecraft networking I/O which reuses your minecraft server port. (e.g. 25565)
 

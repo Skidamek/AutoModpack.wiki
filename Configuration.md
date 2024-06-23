@@ -1,5 +1,3 @@
-## Config File Locations & Documentation
-
 ### Server Config File
 `~/automodpack/automodpack-server.json`
 

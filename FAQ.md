@@ -1,0 +1,9 @@
+### Do I have to open any port on my router?
+No, you don't need to. By default AutoModpack injects into minecraft networking I/O which reuses your minecraft server port. (e.g. 25565)
+
+If you want to use different port read [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
+
+### What happens when I update AutoModpack version on server?
+Fear no more, clients **will not** get out of sync. 
+
+Clients always try to sync to the server's version of AutoModpack which is always downloaded from Modrinth.

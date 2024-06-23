@@ -10,12 +10,12 @@ Thanks to [file structure](https://github.com/Skidamek/AutoModpack/wiki/File-Str
 ## My Mods Have Gone
 That's probably because modpack you're using contains the same mod (with the same mod ID)
 Behavior of duplicated files from default mods folder and automodpack modpack mods folder should work like this:
-- It moves what it can move
-- If the client mod is a duplicate of what modpack contains then it removes it from client so that you don't need to restart game just when you launched it and modpack get updated - basically having these mods separately allows for seamless updates
-- If you have client mods which require specific mod which is also a duplicate of what modpack contains it should stay
+- It moves what it can move.
+- If the client mod is a duplicate of what modpack contains then it removes it from client so that you don't need to restart game just when you launched it and modpack get updated.
+- If you have client mods which require specific mod which is also a duplicate of what modpack contains it should stay.
 **If it works in different way please report its a bug**
 
 ### But Why?
 Duplicated mods already exists in `~/automodpack/modpacks/<modpack>/mods/`.
 
-Pros of this solution can be found [there](https://github.com/Skidamek/AutoModpack/wiki/File-Structure-&-Logic#client)
+Pros of this solution can be found [there](https://github.com/Skidamek/AutoModpack/wiki/File-Structure-&-Logic#client).

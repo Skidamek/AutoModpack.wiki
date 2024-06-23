@@ -1,3 +1,6 @@
+### Is it server side mod?
+No, it's both. You need to have it installed on server as well as on client.
+
 ### Can I use non modpack mods on client?
 Yes, you can add any mod you want to use alongside downloaded modpack by just placing the mod into the default mods folder.
 

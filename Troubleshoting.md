@@ -7,7 +7,7 @@ Well, in fact... It does!
 
 Thanks to [file structure](https://github.com/Skidamek/AutoModpack/wiki/File-Structure-&-Logic#client) you **can** fix this incompatibility error without manually moving any files on client side! 
 
-Just add the required mod to the [modpack](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation), re-generate server modpack and start the game again (It should update modpack and boot properly).
+Just add the required mod to the [modpack](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation), re-generate server modpack and start the game again. (It should update modpack and boot properly)
 
 ## My Mods Have Gone
 That's probably because modpack you're using contains the same mod (with the same mod ID)

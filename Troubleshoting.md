@@ -18,4 +18,4 @@ Behavior of duplicated files from default mods folder and automodpack modpack mo
 ### But Why?
 Duplicated mods already exists in `~/automodpack/modpacks/<modpack>/mods/`.
 
-Pros of this solution can be found [there](https://github.com/Skidamek/AutoModpack/wiki/File-Structure-&-Logic#client).
+Advantages of this solution can be found [there](https://github.com/Skidamek/AutoModpack/wiki/File-Structure-&-Logic#client).

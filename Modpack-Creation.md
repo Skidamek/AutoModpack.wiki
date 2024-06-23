@@ -1,4 +1,4 @@
-**Yes, you can add *anything* to modpack.**
+**Yes, you can add *anything* to your modpack.**
 
 #### Two ways of adding content to the modapck.
 

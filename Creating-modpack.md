@@ -1,11 +1,10 @@
-## Adding mods
-By default AutoModpack makes modpack containing *every* mod (file ending with .jar) from your `~/mods/` folder on server. Check server config.
+#### Yes, you can add *anything* to modpack.
 
-## Adding other files
-Yes, you can add *anything* to your modpack.
+#### There are two ways adding content to the modapck.
 
-Place file you want in you modpack to `~/automodpack/host-modpack/main/` this path on server translates to clients `~/.minecraft/` (root directory of minecraft instance).
-
+1. Sync files from server see `syncedFiles` in [config]()
+2. Place files to dedicated folder for modapck `~/automodpack/host-modpack/main/` this path on server translates to clients `~/.minecraft/` (root directory of minecraft instance).
+So for example to add more mods create folder `mods` and place there mods so that will be `~/automodpack/host-modpack/main/`**`your-mod.jar`**.
 So for example to add more mods create folder `mods` and place there mods so that will be `~/automodpack/host-modpack/main/`**`your-mod.jar`**.
 
-Intuitively to add e.g. resourcepack `~/automodpack/host-modpack/resourcepacks/`**`your-resourcepack.zip`**
+#### With default config AutoModpack creates modpack containing *every* mod (file ending with .jar) from server `~/mods/` folder.

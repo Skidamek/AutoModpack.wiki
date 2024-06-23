@@ -7,3 +7,6 @@ If you want to use different port read [config](https://github.com/Skidamek/Auto
 Fear no more, clients **will not** get out of sync. 
 
 Clients always try to sync to the server's version of AutoModpack which is always downloaded from Modrinth.
+
+### Why is the host modpack path so long?
+There are plans to implement ability of adding more than just one `main` modpack.

@@ -13,7 +13,7 @@ Behavior of duplicated files from default mods folder and automodpack modpack mo
 - It moves what it can move.
 - If the client mod is a duplicate of what modpack contains then it removes it from client so that you don't need to restart game just when you launched it and modpack get updated.
 - If you have client mods which require specific mod which is also a duplicate of what modpack contains it should stay.
-**If it works in different way please report its a bug**
+- **If it works in different way please report its a bug**
 
 ### But Why?
 Duplicated mods already exists in `~/automodpack/modpacks/<modpack>/mods/`.

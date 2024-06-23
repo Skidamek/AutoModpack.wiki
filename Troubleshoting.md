@@ -19,7 +19,7 @@ Behavior of duplicated files from default mods folder and automodpack modpack mo
 
 If it causes you to crash game (which it shouldn't) please report.
 
-### But Why Move These Mods?
+### But why move these mods?
 Duplicated mods already exists in `~/automodpack/modpacks/<modpack>/mods/`.
 
 Advantages of this solution can be found [there](https://github.com/Skidamek/AutoModpack/wiki/File-Structure-&-Logic#client).

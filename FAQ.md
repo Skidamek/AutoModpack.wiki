@@ -2,7 +2,7 @@
 No, it's both. You need to have it installed on server as well as on client.
 
 ### Can I use non modpack mods on client?
-Yes, you can add any mod you want to use alongside downloaded modpack by just placing the mod into the default mods folder.
+Yes, you can add any mod you want to use alongside downloaded modpack by just placing the mod into the standard mods folder.
 
 ### How can I delete files from modpack?
 Delete file from server, or exclude it from sync, read about `syncFiles` in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
@@ -11,7 +11,7 @@ Delete file from server, or exclude it from sync, read about `syncFiles` in [con
 Not yet, it may come in the future.
 
 ### Do I have to open any port on my router?
-No, you don't need to. By default AutoModpack injects into minecraft networking I/O which reuses your minecraft server port. (e.g. 25565)
+No, you don't need to. By standard AutoModpack injects into minecraft networking I/O which reuses your minecraft server port. (e.g. 25565)
 
 If you want to use different port. Disable `hostModpackOnMinecraftPort` and change `hostPort` in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
 

@@ -11,7 +11,7 @@ Delete file from server, or exclude it from sync, read about `syncFiles` in [con
 Not yet, it may come in the future.
 
 ### Do I have to open any port on my router?
-No, you don't need to. By standard AutoModpack injects into minecraft networking I/O which reuses your minecraft server port. (e.g. 25565)
+No, you don't need to. By default AutoModpack injects into minecraft networking I/O which reuses your minecraft server port. (e.g. 25565)
 
 If you want to use different port. Disable `hostModpackOnMinecraftPort` and change `hostPort` in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
 
@@ -27,4 +27,4 @@ There are plans to implement ability of adding more than just one, `main` modpac
 All of the versions you see in the [latest release](https://github.com/Skidamek/AutoModpack/releases/latest).
 
 ### Does this mod updates other mods?
-No, it's out of scope for of this project. This mod only synchronizes server modpack to the clients.
+No, it's out of scope for this project. This mod only synchronizes server modpack to the clients.

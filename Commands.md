@@ -1,5 +1,5 @@
 - `/automodpack` - Status of automodpack and general help.
-- `/automodpack generate` - Generate new modpack-content.json file on server, which results in modpack update for clients.
+- `/automodpack generate` - Generate modpack.
 - `/automodpack host` - Status of modpack hosting.
 - `/automodpack host start` - Start modpack hosting.
 - `/automodpack host stop` - Stop modpack hosting.

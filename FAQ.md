@@ -5,7 +5,7 @@ No, it's both. You need to have it installed on server as well as on client.
 Yes, of course. Just remember to generate modpack via command /`automodpack generate`.
 
 ## Does it work with single-player world shared via essential, world host, e4mc?
-Unfortunately, no. AutoModpack relies on HTTP protocol, which these mods does not allow to use.
+Unfortunately, no. AutoModpack relies on HTTP protocol, which these mods don't allow to use.
 
 ### Can I use non modpack mods on client?
 Yes, you can add any mod you want to use alongside downloaded modpack by just placing the mod into the standard mods folder.

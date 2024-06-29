@@ -11,7 +11,7 @@ Unfortunately, no. AutoModpack relies on HTTP protocol, which these mods don't a
 Yes, you can add any mod you want to use alongside downloaded modpack by just placing the mod into the standard mods folder.
 
 ### How can I delete files from modpack?
-Delete file from server, or exclude it from sync, read about `syncFiles` in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
+Delete file from server, or exclude it from sync, read about `syncedFiles` in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
 
 ### Can I remove/disable non modpack files/mods from player use?
 Not yet, it may come in the future.

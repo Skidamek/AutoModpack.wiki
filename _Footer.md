@@ -1,1 +1,1 @@
-Anything unclear or inaccurate? Please let me know at discord [skidam](https://discordapp.com/users/464522287618457631)
+Anything unclear or inaccurate? Please let me know at discord [@skidam](https://discordapp.com/users/464522287618457631)

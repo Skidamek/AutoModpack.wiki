@@ -4,7 +4,7 @@
 
 - To re-use already existing files on server use `syncedFiles` read more in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file). As an example with default config it creates modpack containing *every* mod (file ending with .jar) from server `~/mods/` folder.
 
-- To add files more files to modpack use separate directory `~/automodpack/host-modpack/main/`.
+- To add more files to modpack use separate directory `~/automodpack/host-modpack/main/`.
 For example to add more mods create folder `mods` and place there mods so that will be `~/automodpack/host-modpack/main/mods/`**`your-mod.jar`**.
 Or to add resourcepacks analogically create folder `resourcepacks` and place there resourcepacks so that will be `~/automodpack/host-modpack/main/resourcepacks/`**`your-resourcepack.zip`**.
 

@@ -12,4 +12,6 @@ All of the selected modpack files are copied to `~/.minecraft/` besides **mods**
 
 Mods are not copied for a reason, it gives AutoModpack full control of what and when load into the loader.
 
-Thanks to that modpack can be seamlessly updated on boot before loading any of modpack mods and just after update it can load whole up-to-date modpack and continue with loading process, otherwise it would require a restart.
+Also AutoModpack tries to delete most of duplicated mods from standard mods folder in favor of AutoModpack's one.
+
+Thanks to that modpack can be seamlessly updated on boot before loading any of modpack mods and just after update, it can load whole up-to-date modpack and continue with loading process, otherwise it would require a restart.

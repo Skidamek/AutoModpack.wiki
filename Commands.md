@@ -4,4 +4,5 @@
 - `/automodpack host start` - Start modpack hosting.
 - `/automodpack host stop` - Stop modpack hosting.
 - `/automodpack host restart` - Restart modpack hosting.
+- `/automodpack host connections` - Lists all currently active modpack host connections.
 - `/automodpack config reload` - Reload config files.

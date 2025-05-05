@@ -1,7 +1,7 @@
 ### Is it server side mod?
 No, it's both. You need to have it installed on server as well as on client.
 
-### How do i add client only mods to the modpack? (e.g. server crashes with this mod but i want it for clients)
+### How do i add client only mods to the modpack? (e.g. server crashes with some mod but i want it for clients)
 Read [this page](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation)
 
 ### Does it work on lan (single-player world with option for other players to join)?

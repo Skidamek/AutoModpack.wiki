@@ -4,6 +4,9 @@ No, it's both. You need to have it installed on server as well as on client.
 ### How do i add client only mods to the modpack? (e.g. server crashes with some mod but i want it for clients)
 Read [this page](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation)
 
+### How to verify fingerprint?
+Copy the fingerprint from your server console to the game, this prevents attacks such as [MITM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
+
 ### Does it work on lan (single-player world with option for other players to join)?
 Yes. Just remember to generate modpack via command /`automodpack generate` and start modpack host /`automodpack host start`.
 

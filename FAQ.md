@@ -1,6 +1,9 @@
 ### Is it server side mod?
 No, it's both. You need to have it installed on server as well as on client.
 
+### How do i add client only mods to the modpack? (e.g. server crashes with this mod but i want it for clients)
+Read [this page](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation)
+
 ### Does it work on lan (single-player world with option for other players to join)?
 Yes. Just remember to generate modpack via command /`automodpack generate` and start modpack host /`automodpack host start`.
 
@@ -11,7 +14,7 @@ Likely no, most of these type of mods forward only minecraft packets. These mods
 Yes, you can add any mod you want to use alongside downloaded modpack by just placing the mod into the standard mods folder.
 
 ### How can I delete files from modpack?
-Delete file from server, or exclude it from sync, read about `syncedFiles` in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
+Just delete file from server, or exclude it from sync, read about `syncedFiles` in [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration#server-config-file)
 
 ### Can I remove/disable non modpack files/mods from player use?
 Not yet, it may come in the future.

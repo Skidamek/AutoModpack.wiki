@@ -9,3 +9,5 @@ For example to add more mods create folder `mods` and place there mods so that w
 Or to add resourcepacks analogically create folder `resourcepacks` and place there resourcepacks so that will be `~/automodpack/host-modpack/main/resourcepacks/`**`your-resourcepack.zip`**.
 
 Both of these methods translate to the `~/.minecraft/` on client side (root directory of minecraft instance).
+
+Remember to regenerate the modpack using /`automodpack generate` [more commands](https://github.com/Skidamek/AutoModpack/wiki/Commands)

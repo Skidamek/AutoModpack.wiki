@@ -9,7 +9,7 @@ Just copy the fingerprint from your server console to the game. This prevents at
 
 However please do not think of it like a password to the modpack, its not a password or any secret, its a public verifiable piece of server certificate, anyone can download modpack without previous knowledge of such fingerprint e.g. by bypassing this check with `I AM INCREDIBLY STUPID`. (don't do it)
 
-If you don't want players to explicitly verify the certificate, you can provide your own CA signed certificate e.g. from [Let's Encrypt](https://letsencrypt.org/) on the server in the `~/automodpack/.private/`, replace the `key.pem` and `cert.crt` files (here be cautions as interception of these files may result in impersonation of the server, [read more](https://security.stackexchange.com/a/16694)).
+If you don't want players to explicitly verify the certificate and you own a domain (required), you can provide your own CA signed certificate e.g. from [Let's Encrypt](https://letsencrypt.org/) on the server in the `~/automodpack/.private/`, replace the `key.pem` and `cert.crt` files (here be cautions as interception of these files may result in impersonation of the server, [read more](https://security.stackexchange.com/a/16694)).
 
 ### How to restrict access to my modpack?
 Enable `validateSecrets` in the [config](https://github.com/Skidamek/AutoModpack/wiki/Configuration), turn on `online-mode` in the server.properties and enable whitelist or ban someone.

@@ -7,7 +7,7 @@ Read [this page](https://github.com/Skidamek/AutoModpack/wiki/Modpack-Creation)
 ### How to verify the certificate fingerprint?
 Just copy the fingerprint from your server console to the game. This prevents attacks such as [MITM](https://en.wikipedia.org/wiki/Man-in-the-middle_attack). Its recommended to share this fingerprint with players ahead of time.
 
-However please do not think of it like a password to the modpack, its not a password or any secret, its a public verifiable piece of server certificate, anyone can download modpack without previous knowledge of such fingerprint.
+However please do not think of it like a password to the modpack, its not a password or any secret, its a public verifiable piece of server certificate, anyone can download modpack without previous knowledge of such fingerprint e.g. by bypassing this check with `I AM INCREDIBLY STUPID`. (don't do it)
 
 If you don't want players to explicitly verify the certificate, you can provide your own CA signed certificate e.g. from [Let's Encrypt](https://letsencrypt.org/) on the server in the `~/automodpack/.private/`, replace the `key.pem` and `cert.crt` files (here be cautions as interception of these files may result in impersonation of the server, [read more](https://security.stackexchange.com/a/16694)).
 

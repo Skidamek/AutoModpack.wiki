@@ -10,4 +10,4 @@ Or to add resourcepacks analogically create folder `resourcepacks` and place the
 
 Both of these methods translate to the `~/.minecraft/` on client side (root directory of minecraft instance).
 
-Remember to regenerate the modpack using /`automodpack generate` [more commands](https://github.com/Skidamek/AutoModpack/wiki/Commands)
+Remember to regenerate the modpack using `/automodpack generate` [more commands](https://github.com/Skidamek/AutoModpack/wiki/Commands)

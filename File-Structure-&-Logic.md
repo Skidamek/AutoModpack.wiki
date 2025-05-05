@@ -8,7 +8,7 @@ Modpack generation means creation of `~/automodpack/host-modpack/automodpack-con
 ### Client
 All of downloaded modpacks are kept inside `~/automodpack/modpacks/`.
 
-All of the selected modpack files are copied to `~/.minecraft/` besides **mods*** (with exceptions)
+All of the selected modpack files are copied to `~/.minecraft/` besides **mods*** (with some exceptions)
 
 Mods are not copied for a reason, it gives AutoModpack full control of what and when load into the loader.
 

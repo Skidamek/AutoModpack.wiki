@@ -1,4 +1,4 @@
-# This wiki is deprecated! See new wiki https://moddedmc.wiki/en/project/automodpack/docs
+# This wiki is deprecated! [New wiki](https://moddedmc.wiki/en/project/automodpack/docs)
 
 **If you have any questions or notice something unclear, feel free to reach out on [Discord](https://discord.gg/hS6aMyeA9P) or create GitHub issue.**
 
